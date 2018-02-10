@@ -8,7 +8,7 @@
 * **Faustino**: Developer, focused on non-Android development
 
 # Core Features
-* Geolocalization
+* Geolocation
     * See linked device location
     * Create availability zones for watched
     * Get notifications when outside zones
