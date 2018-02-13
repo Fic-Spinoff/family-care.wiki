@@ -5,7 +5,7 @@ Family care is an Android App that will track your family members state. It is f
 # Development team members
 * **Gonzalo**: Team master, orchestration (scrum master, PR acceptance...)
 * **Carlos**: Developer, focused on sensors
-* **Cristel**: Developer, focused on UX
+* **Christel**: Developer, focused on UX
 * **Diego**: Developer, focused on Social Medias
 * **Faustino**: Developer, focused on non-Android development
 
