@@ -3,11 +3,11 @@
 Family care is an Android App that will track your family members state. It is focused on help you with the care of older people, your parents or grandparents as well as people with neurodegenerative diseases or cognitive diseases. The main purpose is to make it easier for you to detect if something goes wrong and solve that problem.
 
 # Development team members
-* **Gonzalo**: Team master, orchestration (scrum master, PR acceptance...)
-* **Carlos**: Developer, focused on sensors
-* **Christel**: Developer, focused on UX
-* **Diego**: Developer, focused on Social Medias
-* **Faustino**: Developer, focused on non-Android development
+* **[Gonzalo](https://github.com/zalito12)**: Team master, orchestration (scrum master, PR acceptance...)
+* **[Carlos](https://github.com/bougar)**: Developer, focused on sensors
+* **[Christel](https://github.com/taotrooper)**: Developer, focused on UX
+* **[Diego](https://github.com/Diego-Fic)**: Developer, focused on Social Medias
+* **[Faustino](https://github.com/faustinoco)**: Developer, focused on non-Android development
 
 # Core Features
 * Geolocation
