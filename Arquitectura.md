@@ -1,2 +1,7 @@
 # Arquitectura
-<img src="https://raw.githubusercontent.com/Fic-Spinoff/family-care/master/doc/arch.jpg" height="300">
+
+Utilizaremos una arquitectura cliente-servidor. Los dispositivos se comunicarán entre si a través de un servidor, que recibirá los datos del dispositivo que está siendo vigilado y actualizará la información para que los vigilantes accedan a los datos más recientes, o sea que el vigilante mostrará datos en tiempo real desde el servidor.
+
+A parte habrá envío y solicitud de datos bajo demanda como por ejemplo en el caso de las notificaciones. Por otro lado, barajamos la posibilidad de utilizar sensores externos, concretamente pulsómetros o similares, que se comunicarían por Bluetooth.
+
+![Arquitectura](https://raw.githubusercontent.com/Fic-Spinoff/family-care/master/doc/arch.jpg)
