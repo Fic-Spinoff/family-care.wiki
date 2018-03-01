@@ -21,3 +21,7 @@ Desde la vista del mapa podremos ver la situación actual del VIP así como las 
 
 Por último vemos un ejemplo de notificación como las que recibirán los Guardias cuando suceda algún evento inesperado o que se salga de los parámetros definidos como normales.
 ![mockup 4](https://raw.githubusercontent.com/Fic-Spinoff/family-care/master/doc/row4.jpg)
+
+# First Android mockups
+![mockup 5](https://raw.githubusercontent.com/Fic-Spinoff/family-care/master/doc/android1.jpg)
+![mockup 6](https://raw.githubusercontent.com/Fic-Spinoff/family-care/master/doc/android2.jpg)
