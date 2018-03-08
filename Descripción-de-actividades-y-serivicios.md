@@ -43,8 +43,9 @@
 * En esta activity es posible visualizar en tiempo real la posición del VIP. En esta pantalla se podrá visualizar y editar las zonas de seguridad
 
 ![activity3](https://raw.githubusercontent.com/Fic-Spinoff/family-care/master/doc/activity3.jpg)
+
 ![activity-flow3](https://raw.githubusercontent.com/Fic-Spinoff/family-care/master/doc/activity3-2.jpg)
-(**nota**: diagrama de estados optativo, ved si no hay que enlazarlos a otra activity como la de configuración)
+
 
 ### Activity 10: Actividad
 * En esta pantalla se listan las actividades registradas por la aplicación realizadas por el VIP ordenadas en orden cronológico
