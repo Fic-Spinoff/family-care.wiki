@@ -65,7 +65,7 @@ Aunque hemos utilizado actividades para este planteamiento inicial, usaremos fra
 * **Actividad de acuerdo:**  Una de las actividades más sencillas donde el usuario debe aceptar el contrato para proseguir.
 * **Actividad contenedora de Vigilante:** Contaremos con una actividad que contendrá varios fragmentos para el rol de vigilante, por los que se navegará con la barra inferior.
 * **Actividad contenedora de VIP:** Al igual que con el vigilante utilizaremos fragmentos para cambiar de una pantalla a otra con la barra inferior y mantener el contexto.
-* **Actividad de miembros:** En dispositivos grandes, la actividad contenedora de VIP descrita arriba contiene un nuevo fragmento que muestra una lista de miembros. Si por el contrario es un dispositivo pequeño, este fragmento no será desplegado y esta lista será la mostrada por defecto en el fragmento de actividad principal.
+* **Actividad de miembros:** En dispositivos grandes, la actividad contenedora de VIP descrita arriba contiene un nuevo fragmento que muestra una lista de miembros. Si por el contrario es un dispositivo pequeño o la orientación es vertical, este fragmento no será desplegado y esta lista será la mostrada por defecto en el fragmento de actividad principal.
 * **Actividades de configuración:** Habrá dos actividades de configuración (una para vigilante y otra para VIP) que serán accesibles desde casi cualquier pantalla.
 
 Como se puede ver utilizaremos actividades cuando exista un cambio de contexto marcado, por ejemplo en el caso de la configuración, ya que es accesible desde cualquier lugar y se debe volver a la pantalla anterior manteniendo su estado.
