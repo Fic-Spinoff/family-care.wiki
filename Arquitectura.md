@@ -4,4 +4,4 @@ Utilizaremos una arquitectura cliente-servidor. Los dispositivos se comunicarán
 
 A parte habrá envío y solicitud de datos bajo demanda como por ejemplo en el caso de las notificaciones. Por otro lado, barajamos la posibilidad de utilizar sensores externos, concretamente pulsómetros o similares, que se comunicarían por Bluetooth.
 
-![Arquitectura](https://raw.githubusercontent.com/Fic-Spinoff/family-care/master/doc/arch.jpg)
+![Arquitectura](https://media.githubusercontent.com/media/Fic-Spinoff/family-care/master/docs/arch.jpg)
