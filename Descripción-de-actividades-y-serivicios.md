@@ -1,5 +1,5 @@
 ## Actividades
-![activity-flow1](https://raw.githubusercontent.com/Fic-Spinoff/family-care/master/doc/activity1.jpg)
+![activity-flow1](https://media.githubusercontent.com/media/Fic-Spinoff/family-care/master/docs/activity1.jpg)
 ### Activity 1: Login de la aplicación
 * Al iniciarse la aplicación se muestra como primera activity el proceso de logeado, registro en la aplicación. Para la cual se utilizará el servicio de google para autenticarse. 
 * Después de que se haya logeado el usuario en la aplicación y pulsado el botón de “Sign In” le llevará a la siguiente actividad como se puede ver en la imagen superior donde se seleccionará un rol.
@@ -22,7 +22,7 @@
 * En esta activity se le mostrará el id del dispositivo que va a enlazar. 
 * Además dispone en la parte inferior de una barra de navegación donde poder acceder al listado de miembros que son vigilados por el vigilante (se hace uso de firebase), mapa donde localizar los distintos dispositivos (se utilizará el servicio de mapas de google como content provider) y también poder ver los dispositivos actualmente enlazadas con su cuenta.
 
-![activity-flow2](https://raw.githubusercontent.com/Fic-Spinoff/family-care/master/doc/activity2.jpg)
+![activity-flow2](https://media.githubusercontent.com/media/Fic-Spinoff/family-care/master/docs/activity2.jpg)
 
 ### Activity 5 : Dispositivos vinculados
 * Una vez se accede mediante la barra de navegación al listado de miembros podemos ver una pantalla en la que se nos muestran los dispositivos asociados al vigilante.
@@ -42,9 +42,9 @@
 * Mediante la barra de navegación es posible acceder toda la información registrada por el VIP.
 * En esta activity es posible visualizar en tiempo real la posición del VIP. En esta pantalla se podrá visualizar y editar las zonas de seguridad
 
-![activity3](https://raw.githubusercontent.com/Fic-Spinoff/family-care/master/doc/activity3.jpg)
+![activity3](https://media.githubusercontent.com/media/Fic-Spinoff/family-care/master/docs/activity3.jpg)
 
-![activity-flow3](https://raw.githubusercontent.com/Fic-Spinoff/family-care/master/doc/activity3-2.jpg)
+![activity-flow3](https://media.githubusercontent.com/media/Fic-Spinoff/family-care/master/docs/activity3-2.jpg)
 
 
 ### Activity 10: Actividad
@@ -56,7 +56,7 @@
 ### Activity 12: Estadísticas
 * En esta pantalla se muestran estadísticas relacionados con los datos obtenidos a partir del histórico del VIP. El objetivo es mostrar de manera visual un resumen del estado del VIP.
 
-![activity4](https://raw.githubusercontent.com/Fic-Spinoff/family-care/master/doc/activity4.jpg)
+![activity4](https://media.githubusercontent.com/media/Fic-Spinoff/family-care/master/docs/activity4.jpg)
 
 ## Fragmentos
 Aunque hemos utilizado actividades para este planteamiento inicial, usaremos fragmentos en muchos casos, empleando actividades nuevas cuando haya cambios de contexto muy marcados, de momento contamos con los siguientes escenarios:
