@@ -1,9 +1,26 @@
-# SharedPreferences
+## SharedPreferences
 
-**Fichero StartPrefs:**
-- Boolean IS_LOGGED_IN: indica si el usuario ha hecho login anteriormente
-- String GOOGLE_ID_TOKEN: guarda el ID token de usuario de Google
-- String GOOGLE_EMAIL: guarda el email del usuario de Google
-- String USER_NAME: guarda el nombre de usuario (display name) del usuario de Google
-- String KEY_ROLE: guarda el rol del usuario. Valores posibles son ROLE_GUARD y ROLE_VIP
-- Boolean TERMS_AGREED: guarda si el usuario ha aceptado los términos de uso de la app
+### Fichero Prefs.User
+- String UID: guarda el ID del usuario
+- String Role: guarda el rol del usuario. Valores posibles son VIP y GUARD
+
+### Fichero Prefs.Vip
+- Int State: guarda estado del usuario VIP. Indica si está quieto (still) o no (not still)
+- Boolean Timer: guarda si se ha creado un timer de estado o no
+- Boolean Still: guarda si en Firebase el estado del usuario es still o no
+
+## Almacenamiento en la nube
+
+Se ha utilizado una base de datos de Firebase para almacenar, procesar y manejar toda la información que maneja la aplicación.
+
+### Usuarios
+
+![Usuarios](https://i.imgur.com/KjSmaTA.jpg)
+
+### Log de Eventos
+
+![Eventos](https://i.imgur.com/z4F0dm7.jpg)
+
+### Grupos de notificaciones
+
+![Grupos de notificaciones](https://i.imgur.com/Tw8RZEN.jpg)
