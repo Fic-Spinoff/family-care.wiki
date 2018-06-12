@@ -19,3 +19,8 @@ La plataforma Android admite tres categorías de sensores:
 | Proximidad | Mide la proximidad de un objeto en cm en relación con la pantalla de visualización de un dispositivo. Este sensor generalmente se utiliza para determinar si un teléfono está siendo llevado hasta el oído de una persona. |
 | Humedad relativa | Mide la humedad ambiental relativa en porcentaje (%). |
 | Temperatura del dispositivo | Mide la temperatura del dispositivo en grados Celsius (° C). |
+
+## Sensores utilizados en Family Care
+
+* Acelerómetro para detectar las caídas, haciendo cálculos y evaluando las diferencias muy bruscas en los ejes durante el movimiento
+* GPS para detectar las coordenadas y la ubicación del VIP en el mapa
