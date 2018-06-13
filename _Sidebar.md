@@ -1,1 +1,0 @@
-[https://github.com/Fic-Spinoff/family-care/blob/master/Family-care.apk](APK)
